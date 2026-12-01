@@ -7,7 +7,7 @@ const EMAIL = "nischaydilhor@gmail.com";
 const SOCIALS = [
   { label: "GitHub", href: "https://github.com/nischay42", icon: GithubIcon },
   { label: "X", href: "https://x.com/nischay42", icon: XIcon },
-  { label: "LinkedIn", href: "https://linkedin.com/in/nischay42", icon: LinkedinIcon },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/nischay-dilhor-42b1a22b1/", icon: LinkedinIcon },
 ];
 
 const input =

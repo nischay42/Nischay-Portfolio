@@ -19,8 +19,9 @@ export default function Home() {
     url: "https://nischay.is-a-fullstack.dev",
     jobTitle: "Full-Stack Developer",
     sameAs: [
-      "https://github.com/<your-username>",
-      "https://linkedin.com/in/<your-username>",
+      "https://github.com/nischay42",
+      "https://x.com/nischay42",
+      "https://www.linkedin.com/in/nischay-dilhor-42b1a22b1/",
     ],
   };
   
