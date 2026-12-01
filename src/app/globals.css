@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f6f5f2;
+  --foreground: #1f1f1f;
+  --card: #fbfaf8;
+  --muted: #646464;
+  --accent: #3b5bdb;
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --card: #111111;
+  --muted: #a1a1a1;
+  --accent: #7c93f5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-lexend);
+}
+
+/* body { background: var(--background); color: var(--foreground); } */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+  }
+
+  section[id] {
+    scroll-margin-top: 6rem; /* mobile default */
+  }
+
+  @media (min-width: 640px) {
+    section[id] {
+      scroll-margin-top: 6rem; /* tablet */
+    }
+  }
+
+  @media (min-width: 1024px) {
+    section[id] {
+      scroll-margin-top: 7rem; /* desktop */
+    }
+  }
+}
